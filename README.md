@@ -1,26 +1,6 @@
 # AgriScan — Crop Leaf Disease Detection
 
-A self-contained Python & Streamlit prototype for **crop leaf disease detection**, visual lesion highlighting, and recommended farming treatment steps using **OpenCV**, **PIL**, and **NumPy**. Developed as part of the academic project **“Crop Disease Detection Using Machine Learning”** at **MCKV Institute of Engineering**.
-
----
-
-## Academic Project Details
-
-- **Institution:** MCKV Institute of Engineering — Department of Computer Science and Engineering
-- **Programme:** B.Tech in Computer Science and Engineering (2nd Year | 4th Semester | Section: `CSE-2`)
-- **Project Topic:** Crop Disease Detection Using Machine Learning
-- **Project Guide:** Mr. Puspen Lahiri
-
-### Group Members
-
-| Sl. | Name | Roll Number |
-| :---: | :--- | :--- |
-| 01 | Sayantan Samanta | `BTECH/CSE/24/104` |
-| 02 | Rajdip Das | `BTECH/CSE/24/096` |
-| 03 | Sayan Kumar | `BTECH/CSE/24/114` |
-| 04 | Shreya Ghosh | `BTECH/CSE/24/122` |
-| 05 | Ritabrata Chakraborty | `BTECH/CSE/24/099` |
-| 06 | Saurav Kumar | `BTECH/CSE/24/108` |
+A self-contained Python & Streamlit prototype for **crop leaf disease detection**, visual lesion highlighting, and recommended farming treatment steps using **OpenCV**, **PIL**, and **NumPy**.
 
 ---
 
@@ -72,7 +52,7 @@ crop-leaf-disease-detection/
 ├── generate_samples.py      # Procedural synthetic leaf image generator
 ├── requirements.txt         # Minimal Python dependencies
 ├── .gitignore               # Python / Streamlit / IDE ignore rules
-└── README.md                # Documentation & academic project report summary
+└── README.md                # Project documentation & setup guide
 ```
 
 ---
@@ -136,7 +116,7 @@ Raw affinity scores are passed through a temperature-scaled softmax to produce c
 
 ---
 
-## Future Scope (from the Project Report)
+## Future Scope
 
 1. **Deep Learning & Expanded Datasets** — Train CNN / transfer-learning models (TensorFlow/Keras or PyTorch) on labelled datasets such as **PlantVillage** to support more crops and disease classes.
 2. **Real-Time Mobile Detection** — Package lightweight/quantized models for smartphone capture and field use.
