@@ -62,7 +62,7 @@ crop-leaf-disease-detection/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/crop-leaf-disease-detection.git
+git clone https://github.com/sayantan-builds/crop-leaf-disease-detection.git
 cd crop-leaf-disease-detection
 ```
 
